@@ -1,0 +1,9 @@
+
+wenv/
+.env
+
+ffmpeg/
+allmusic/
+downloaded_music/
+*.json
+*.pyc
